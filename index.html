@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Lights Simulator | LKS SMK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Menu Controls / Navbar (tapi bukan navbar) -->
+    <div id="controls">
+        <h1>Simulator Lalu Lintas</h1>
+        <div class="buttons">
+            <button id="start-btn">Mulai</button>
+            <button id="reset-btn">Reset</button>
+            <button id="pause-btn">Pause</button>
+        </div>
+        <div class="progress-bar">
+            <p>North: <span id="car-north">0/10</span></p>
+            <p>South: <span id="car-south">0/10</span></p>
+            <p>West: <span id="car-west">0/10</span></p>
+            <p>East: <span id="car-east">0/10</span></p>
+        </div>
+        <!-- Stats & Score -->
+        <div class="stats">
+            <p>Mobil Aktif: <span id="car-count">0</span></p>
+        </div>
+        <div class="score">
+            <p>Score: <span id="score">0</span></p>
+        </div>
+    </div>
+
+    <!-- Jalan -->
+    <div id="simulation-container">
+        <div class="road vertical"></div>
+        <div class="road horizontal"></div>
+
+        <!-- Lampu Lalu Lintas -->
+        <div class="traffic-light-container" id="light-north" style="top: 370px; left: 470px;"></div>
+        <div class="traffic-light-container" id="light-south" style="top: 150px; left: 300px;"></div>
+        <div class="traffic-light-container" id="light-east" style="top: 370px; left: 300px;"></div>
+        <div class="traffic-light-container" id="light-west" style="top: 150px; left: 470px;"></div>
+    </div>
+
+    <footer>Hope you enjoy just seeing a basic-randomly traffic lights!</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
